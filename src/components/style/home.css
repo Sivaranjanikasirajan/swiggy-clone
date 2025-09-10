@@ -1,0 +1,50 @@
+body{
+background-color: rgb(255, 77, 0);
+}
+/* logo */
+#swig{
+    display: flex;
+    gap: 20px;  
+    font-size: 30px;
+    color: white;
+    font-weight:bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+ul{
+    display: flex;
+    list-style-type:none;
+    gap: 40px;
+     font-size: 16px;
+    color: white;
+    font-weight:bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+.main-nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.sub-nav{
+    display: flex;
+    gap: 100px;
+    
+}
+.sbtn{
+    border: none;
+    background-color: black;
+    color: white;
+    width: 4cm;  height: 60px;
+    border-radius: 20px;
+}
+.lside-img{
+    position: absolute;
+    
+    left: 0;
+    top: 2cm;
+}
+.rside-img{
+    position: absolute;
+    right: 0;
+    top: 2cm;
+}
